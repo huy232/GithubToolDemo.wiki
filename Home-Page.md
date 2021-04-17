@@ -3,9 +3,9 @@ The Home Screen will consist of screen were one can browse through the products 
 Figure 4.2.1: Banner area layout interface
 ![Homepage2](https://i.imgur.com/jd6vFlt.png)
 Figure 4.2.2: Top sale layout interface 
-![Homepage3](https://i.imgur.com/HjioKZU.png)
+![Homepage3](https://i.imgur.com/HjioKZU.png)<br/>
 Figure 4.2.3: Special Price layout interface
-![Homepage4](https://i.imgur.com/XeInSCe.png)
+![Homepage4](https://i.imgur.com/XeInSCe.png)<br/>
 Figure 4.2.4: Category of Apple brands 
 ![Homepage5](https://i.imgur.com/FdvBTgS.png)
 Figure 4.2.5: Category of Redmi brands
