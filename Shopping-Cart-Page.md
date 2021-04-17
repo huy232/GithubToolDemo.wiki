@@ -1,6 +1,6 @@
 The customer can add products to the shopping cart. In the shopping cart layout, the customer can update quantity, add to wish list or delete products. In the wish list layout, the customer can add to products to the shopping cart. The system will automatic calculate to subtotals and update product status.
 
-The shopping cart page has 3 layouts:
+The shopping cart page has 3 layouts:<br/>
 •	Calculate to subtotal <br/>
 •	Wish list <br/>
 •	Shopping cart <br/>
