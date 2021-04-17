@@ -36,3 +36,7 @@ o	Update product status:<br/>
 
 o	Calculate to subtotals:<br/>
 	When customer finds the product he wants, add to shopping carts or update quantity or add to the wish list. The system will calculate total price and shows to customer<br/>
+
+**1.2. Use case specification**<br/>
+![](https://i.imgur.com/2ZvDt5M.png)<br/>
+
