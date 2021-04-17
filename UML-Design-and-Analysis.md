@@ -39,4 +39,7 @@ o	Calculate to subtotals:<br/>
 
 **1.2. Use case specification**<br/>
 ![](https://i.imgur.com/2ZvDt5M.png)<br/>
+![](https://i.imgur.com/suZr1mo.png)<br/>
+![](https://i.imgur.com/DT40bxa.png)<br/>
+![](https://i.imgur.com/HeEJlui.png)<br/>
 
