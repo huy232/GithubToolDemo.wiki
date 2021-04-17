@@ -42,4 +42,5 @@ o	Calculate to subtotals:<br/>
 ![](https://i.imgur.com/suZr1mo.png)<br/>
 ![](https://i.imgur.com/DT40bxa.png)<br/>
 ![](https://i.imgur.com/HeEJlui.png)<br/>
+![](https://i.imgur.com/9czLlUv.png)<br/>
 
